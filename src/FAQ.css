@@ -1,0 +1,86 @@
+/* FAQ Page Styles */
+/* body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #222, whitesmoke, #222);
+    color: white; /
+    font-family: monospace; 
+  }
+   */
+
+*{
+  transition: .4s;
+  
+}   
+
+
+  .faq-page {
+    display: flex;
+    justify-content: center;
+    color: #fff;  
+  }
+  .maindiv{
+    padding: 10px;
+    width: 100%;
+    background-color: transparent;
+}
+  /* FAQ Container Styles */
+  .faq-container {
+    background-color: #333; /* Set a darker grey background color for the FAQ section */
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    width: 85%;
+  }
+  
+  /* FAQ Header Styles */
+  .faq-header {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  /* FAQ Item Styles */
+  .faq-item {
+    margin-bottom: 15px;
+  }
+  
+  /* Question Styles */
+  .question {
+    font-weight: bold;
+    cursor: pointer;
+    padding: 10px;
+    background-color: #111111; /* Set a dark background color for the question */
+    border-radius: 5px;
+    letter-spacing: 1px;
+  }
+  
+  /* Toggle Icon Styles */
+  .toggle-icon {
+    font-size: 18px;
+  }
+  
+  .open {
+    transform: rotate(-45deg);
+  }
+  
+  .closed {
+    transform: rotate(45deg);
+  }
+  
+  /* Answer Styles */
+  .answer {
+    padding: 10px;
+    margin-top: 3px;
+    background-color: #f0f0f0; /* Set a slightly lighter background color for the answer */
+    border-radius: 5px;
+    color:#000;
+    animation: makeVisible 2s;
+  }
+  @keyframes makeVisible {
+    0%{
+      opacity: 0;
+    }
+    100%{
+      opacity: 1;
+    }
+  }

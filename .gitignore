@@ -1,0 +1,32 @@
+# Dependency directories
+/node_modules
+
+# Production build directory
+/build
+
+# Development server files
+/.cache
+/.eslintcache
+
+# IDE files
+/.idea
+/.vscode
+
+# macOS specific files
+.DS_Store
+
+# Environment variables file
+.env
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor-specific files
+*.swp
+*~
+
+# Dependency lock files
+yarn.lock
+package-lock.json

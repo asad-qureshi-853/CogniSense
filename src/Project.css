@@ -1,0 +1,93 @@
+.maindiv{
+    padding: 10px;
+    width: 100%;
+    background-color: transparent;
+}
+.centerblock{
+overflow: hidden;
+}
+.project-flex-box{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    overflow-y:auto ;
+    padding: 15px;
+    height: 550px;
+    padding: 10px;
+}
+
+.history-container{
+    display: flex;
+    flex-direction: column;
+    margin-block: 10px;
+    margin-bottom: 15px;
+    padding: 15px;
+    background:var(--secondary-color) ;
+    color: #fff;
+    border-radius:10px ;
+    position: relative;
+    padding-top: 30px;
+}
+.history-container .date{
+    margin: 10px;
+    position: absolute;
+    right: 10px;
+    top: 4px;
+}
+
+.history-container .btn{
+    width:max-content ;
+    height: auto;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: var(--primary-color);
+    color:#000;
+    padding-inline: 30px;
+    margin: 10px;
+    margin-left: 20px;
+}
+
+@media only screen and
+ (max-width: 800px) {}
+
+::-webkit-scrollbar{
+    width: 18px;
+    padding: 5px;
+    
+}
+::-webkit-scrollbar-track{
+    background: var(--secondary-color) !important;
+    border-radius: 5px;
+
+}
+::-webkit-scrollbar-thumb{
+    border-radius: 5px;
+    background-color: var(--primary-color);
+    padding: 5px;
+    border: 3px solid var(--secondary-color);
+}
+
+.project-detail {
+    background: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    font-family: 'Arial', sans-serif;
+  }
+  
+  .project-detail h3 {
+    color: #333;
+    font-size: 24px;
+  }
+  
+  .project-detail p {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-top: 10px;
+  }
+  
+  

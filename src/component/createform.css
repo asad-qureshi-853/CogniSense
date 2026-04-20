@@ -1,0 +1,58 @@
+
+  .cf-eapp-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  .cf-card {
+    margin: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.856);
+    padding: 20px;
+    padding-right: 10px;
+    width: 90%;
+    height: 500px;
+    overflow-y:auto ; /* Ensures content doesn't overflow */
+  }
+  
+  .cf-input-container {
+    margin-bottom: 20px;
+  }
+  
+  .cf-label {
+    display: block;
+    margin-bottom: 5px;
+  }
+  
+  .cf-input,
+  .cf-select {
+    width: 90%;
+    padding: 8px;
+    margin-top: 4px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-block: 5px;
+  }
+  
+  .cf-button {
+    background: linear-gradient(to left,#05529f,#e71b98) ;
+    color: #fff;
+    border: none;
+    width: 100%;
+    border: 1px solid black;
+    margin-top: 10px;
+    border-radius: 4px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: .3s;
+  }
+  
+  .cf-button:hover {
+    transition: .3s;
+    background: #05529f;
+  }
+  
